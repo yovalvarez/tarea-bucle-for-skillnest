@@ -1,0 +1,42 @@
+# Tabla ventas
+ventas  = [
+    {
+        "producto": "Notebook",
+        "precio": 1500,
+        "cantidad": 5,
+        "fecha": "2026-01-01"
+    },
+    {
+        "producto": "Celular",
+        "precio": 250,
+        "cantidad": 6,
+        "fecha": "2026-01-02"
+    },
+    {
+        "producto": "Tablet",
+        "precio": 100,
+        "cantidad": 2,
+        "fecha": "2026-01-03"
+    }
+]
+
+Ejercicio 2: Calcular ingresos totales
+Ingresos totales: $9200
+
+Ejercicio 3: Analizar el producto mas vendido
+Producto mas vendido: Celular con 6 unidades.
+
+Ejercicio 4: Promedio de precio por producto
+Producto: Notebook, Precio Promedio: $1500.0
+Producto: Celular, Precio Promedio: $250.0
+Producto: Tablet, Precio Promedio: $100.0
+
+Ejercicio 5: Ventas por dia
+Fecha: 2026-01-01, Ingresos: $7500
+Fecha: 2026-01-02, Ingresos: $1500
+Fecha: 2026-01-03, Ingresos: $200
+
+Ejercicio 6: Resumen de ventas por producto
+Producto: Notebook, Cantidad Total: 5, Ingresos Totales: $7500, Precio Promedio: $1500.00
+Producto: Celular, Cantidad Total: 6, Ingresos Totales: $1500, Precio Promedio: $250.00
+Producto: Tablet, Cantidad Total: 2, Ingresos Totales: $200, Precio Promedio: $100.00
